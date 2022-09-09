@@ -1,1 +1,1 @@
-Welcome to the taqniatimes.com wiki!
+Welcome to the  wiki!
